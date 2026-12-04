@@ -1,0 +1,20 @@
+ALEX MERCER
+Full-Stack Web Developer
+Email: alex.mercer.dev@example.com | Location: San Francisco, CA
+
+SUMMARY
+Passionate Full-Stack Web Developer specializing in React.js, HTML5, CSS3, JavaScript, Node.js, and MongoDB.
+
+TECHNICAL SKILLS
+- Frontend: HTML5, CSS3, JavaScript (ES6+), React.js, Vite
+- Backend & Database: Node.js, Express.js, MongoDB
+- Tools: Git, GitHub, VS Code, REST APIs
+
+EDUCATION
+- B.S. in Computer Science — State University of Technology (2021 - 2025)
+- Full-Stack Web Development Certification — Modern Web Academy (2025)
+
+PROJECTS
+1. ShopPulse E-Commerce Platform (React, CSS3, JavaScript, Node.js, MongoDB)
+2. TaskFlow Kanban Workspace (React, Vite, HTML5, CSS3, JavaScript)
+3. SkyCast Weather Analytics (JavaScript, React, CSS3, REST API)

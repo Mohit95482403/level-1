@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="wBg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061024"/>
+      <stop offset="100%" stop-color="#0f2347"/>
+    </linearGradient>
+    <linearGradient id="wArea" x1="0" y1="160" x2="0" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#wBg)"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#0b1730" stroke="#1e3a6e" stroke-width="1.5"/>
+  <!-- Main Current Weather Card -->
+  <rect x="48" y="46" width="240" height="132" rx="12" fill="#112244" stroke="#254680"/>
+  <circle cx="102" cy="96" r="24" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="102" cy="96" r="12" fill="#38bdf8"/>
+  <rect x="148" y="76" width="96" height="24" rx="6" fill="#f8fafc" fill-opacity="0.9"/>
+  <rect x="148" y="112" width="76" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="72" y="146" width="188" height="10" rx="5" fill="#1e3a6e"/>
+  <!-- Forecast Mini Cards -->
+  <rect x="304" y="46" width="92" height="132" rx="12" fill="#112244" stroke="#254680"/>
+  <rect x="326" y="64" width="48" height="8" rx="4" fill="#94a3b8"/>
+  <circle cx="350" cy="108" r="14" fill="#60a5fa" fill-opacity="0.8"/>
+  <rect x="330" y="142" width="40" height="12" rx="6" fill="#f8fafc"/>
+
+  <rect x="408" y="46" width="92" height="132" rx="12" fill="#112244" stroke="#38bdf8"/>
+  <rect x="430" y="64" width="48" height="8" rx="4" fill="#38bdf8"/>
+  <circle cx="454" cy="108" r="14" fill="#38bdf8"/>
+  <rect x="434" y="142" width="40" height="12" rx="6" fill="#f8fafc"/>
+
+  <rect x="512" y="46" width="80" height="132" rx="12" fill="#112244" stroke="#254680"/>
+  <rect x="528" y="64" width="48" height="8" rx="4" fill="#94a3b8"/>
+  <circle cx="552" cy="108" r="14" fill="#3b82f6" fill-opacity="0.8"/>
+  <rect x="532" y="142" width="40" height="12" rx="6" fill="#f8fafc"/>
+  <!-- Temperature Curve -->
+  <rect x="48" y="194" width="544" height="122" rx="12" fill="#112244" stroke="#254680"/>
+  <path d="M68 272 C130 230, 190 258, 252 222 C314 186, 376 244, 438 214 C500 184, 540 226, 574 206 L574 296 L68 296 Z" fill="url(#wArea)"/>
+  <path d="M68 272 C130 230, 190 258, 252 222 C314 186, 376 244, 438 214 C500 184, 540 226, 574 206" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="252" cy="222" r="5" fill="#f8fafc" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="438" cy="214" r="5" fill="#f8fafc" stroke="#38bdf8" stroke-width="2"/>
+</svg>

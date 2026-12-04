@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets!)
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+*.log
